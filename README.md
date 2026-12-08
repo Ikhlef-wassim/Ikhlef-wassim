@@ -64,9 +64,9 @@
 | Project | Description | Links |
 | :--- | :--- | :--- |
 | **Pixel Brick Breaker** | Interactive 60 FPS HTML5 Canvas arcade game with arrow-key paddle physics, wave progression, and persistent high scores.<br><picture><img src="assets/brick-breaker.gif" width="300" alt="Pixel Brick Breaker preview" /></picture> | [Live Demo](https://ikhlef-wassim.github.io/pixel-arcade-web/) &bull; [Source Code](https://github.com/Ikhlef-wassim/pixel-arcade-web) |
-| **Unreal C++ Sandbox** | Unreal Engine 5 C++ gameplay systems repository featuring Blueprint-exposed `UActorComponent` classes and Git LFS asset tracking. | [Source Code](https://github.com/Ikhlef-wassim/unreal-cpp-sandbox) |
-| **Unity Arcade Prototype** | Unity C# gameplay prototype featuring responsive movement, cooldown dash mechanics, and Git LFS asset configuration. | [Source Code](https://github.com/Ikhlef-wassim/unity-arcade-prototype) |
-| **C++ Terminal Arcade** | 2D ASCII rogue dungeon crawler game engine written in pure C++ with custom non-canonical keyboard parsing and bounds physics. | [Source Code](https://github.com/Ikhlef-wassim/cpp-terminal-arcade) |
+| **Unreal C++ Sandbox** | Reusable UE5 C++ health component with damage handling, healing and a Blueprint event for health changes. | [Source Code](https://github.com/Ikhlef-wassim/unreal-cpp-sandbox) |
+| **Unity Arcade Prototype** | Unity C# 2D player controller with movement, grounded jumping and a cooldown dash. | [Source Code](https://github.com/Ikhlef-wassim/unity-arcade-prototype) |
+| **C++ Terminal Arcade** | ASCII dungeon crawler for the terminal in a single C++ file, with instant WASD input via `termios`. | [Source Code](https://github.com/Ikhlef-wassim/cpp-terminal-arcade) |
 | **Sorting Algorithms Visualizer** | Real-time dark-mode sorting visualizer (Bubble, Selection, Insertion, Quick Sort) with live comparison/swap counters. | [Live Demo](https://ikhlef-wassim.github.io/algo-visualizer-web/) &bull; [Source Code](https://github.com/Ikhlef-wassim/algo-visualizer-web) |
 
 ---
